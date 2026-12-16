@@ -21,7 +21,7 @@ This repo is the Power BI half of a larger project. The weekly email report is b
  
 ## Dashboard preview
  
-![BMW Power BI Overview dashboard](screenshots/dashboard_preview.png)
+![BMW Power BI Overview dashboard](screenshots/dashboard_preview1.png)
  
 ![How to Read This Report guide](screenshots/report_guide_preview.png)
  
