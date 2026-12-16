@@ -19,7 +19,7 @@ An interactive Power BI dashboard that gives a commercial team one view of globa
 
 ## Dashboard Preview
 
-![BMW Executive Dashboard](dashboard_preview.png)
+![BMW Executive Dashboard](dashboard_preview1.png)
 
 ## Key Findings
 
