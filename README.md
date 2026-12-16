@@ -116,7 +116,7 @@ The result should be `19,012,242,534,459`.
  
 ## Related repository
  
-The automated weekly sales report, built on the same definitions, lives in [bmw-n8n-kpi-workflow](https://github.com/your-username/bmw-n8n-kpi-workflow).
+The automated weekly sales report, built on the same definitions, lives in [bmw-n8n-kpi-workflow](https://github.com/vixtoe/bmw-sales-n8n-kpi-report).
  
 ## Author
  
